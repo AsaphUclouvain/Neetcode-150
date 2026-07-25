@@ -11,7 +11,7 @@ class Solution:
 
 """
 We go from the back considering the last index as our first goal.
-The goal is updated throughout the array.
+For each index, the goal is set to that index if that index can jump to the goal.
 
 Expl: nums = [2,3,1,1,5]
 

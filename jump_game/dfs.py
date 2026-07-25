@@ -1,7 +1,6 @@
 from typing import List
 import sys
 
-
 sys.setrecursionlimit(10**6)
 
 class Solution:
@@ -20,3 +19,9 @@ class Solution:
             memo[cur] = False
             return False
         return dfs(0, {})
+
+"""
+The dumbest and easiest Solution.
+We check every possible path from the start to the end.
+We add a memoization mechanism to avoid passing twice by the same path.
+"""
